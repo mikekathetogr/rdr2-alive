@@ -21,6 +21,14 @@ The C# source was decompiled from the built DLLs and has been edited in place si
 | Outfit-live | the player's crew, camp, turf, menus, jobs, raids |
 | Favors, Heat, Honor, StrictLaw | smaller systems |
 | TestBench-live | an in-game test harness |
+| BugMark-live | F12 in-game bug marker |
+| Chronicle-live | world chronicle / history |
+| DistrictLife-live | town district life |
+| GangWar2-live | gang wars |
+| WorldSim-live | background world simulation |
+| Storyteller-live | storyteller events |
+
+Still to add (installed, but only the DLL exists, so they will be decompiled): Caravans, Funerals, GiftCash, Intel, PerfLog.
 
 The biggest files are `Outfit-live/OutfitMod/OutfitScript.cs` and `Nemesis-live/NemesisSystem/NemesisMod.cs`, about 100k lines each.
 
