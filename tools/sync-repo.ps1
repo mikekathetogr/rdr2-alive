@@ -1,7 +1,7 @@
-﻿# Refresh the GitHub repo mikekathetogr/rdr2-alive (private) from the working folders and push.
+﻿# Refresh the GitHub repo mikekathetogr/rdr2-alive (public) from the working folders and push.
 # Copies source (.cs/.csproj, no bin/obj), the current docs and tools into C:\Users\mikef\modder\review-pack, commits, pushes.
 param([string]$Msg = "Update $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
-$ErrorActionPreference = 'Continue'; git config --global core.safecrlf false 2>$null
+$ErrorActionPreference = 'Continue'
 $m = 'C:\Users\mikef\modder'; $repo = "$m\review-pack"; $src = "$m\src\decomp"
 Get-ChildItem $src -Recurse -File -Include *.cs,*.csproj | Where-Object { $_.FullName -notmatch '\\(obj|bin)\\' } | ForEach-Object {
   $t = Join-Path "$repo\src" $_.FullName.Substring($src.Length + 1); New-Item -ItemType Directory -Force (Split-Path $t) | Out-Null; Copy-Item $_.FullName $t -Force }

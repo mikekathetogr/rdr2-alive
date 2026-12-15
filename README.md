@@ -4,6 +4,7 @@ A set of ScriptHookRDR2 .NET mods (C#, .NET Framework 4.8) for single-player Red
 The C# source was decompiled from the built DLLs and has been edited in place since, so it reads like decompiled code: long files, and every fix sits in its own dated file or block with a comment quoting the player's request.
 
 ## Start here
+0. `docs/HANDOFF.md`: the current state, rules and next steps in one page.
 1. `docs/ROADMAP-20261214.md`: what is installed, what is next.
 2. `docs/OWNERSHIP.md`: the main architecture rule. Each job has one owner mod, and other mods call it through AppDomain "buses" (`AppDomain.CurrentDomain.SetData("Mod.v1.Name", Func<...>)`).
 3. `docs/STABILITY-PLAN-20261214.md`: why bugs kept coming back, and the plan in progress.
