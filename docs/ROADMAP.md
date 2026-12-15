@@ -250,3 +250,12 @@ Downed 0.1.29 staged (stage-Downed-ready), Mike: 'we will see'.
 - STAGED NemesisMod 1.0.4.14 (`stage-nemesis-10414-rumourcheck-20261216-010553`): captive questioned on his own record (1.0.4.13), Intel boss rumour check every session (1.0.4.14).
 - STAGED Wounds 0.9.9.130 (`stage-wounds-099130-treathold-20261216-011032`): patient stands still while treated.
 - Follow-up: why Nemesis minted a second roster man with the same name (Clifton Logan x2).
+
+## STAGED 16 Dec 2026 ~01:37 Athens (Claude, on top of ChatGPT's 00:25 install) - waiting for Mike's "install"
+- Outfit 0.7.557 (one install, includes 0.7.549-0.7.556): cash books, letter sender, raid real men only (Valentine store), fence 25% of gunsmith price,
+  GangWar2 replies shown at once in plain words, plain rescue-raid odds (was "boiling"), empty camp odds, release no-snitch window, war-aware rescue raids.
+  rdr2\stage-outfit-07557-warraids-20261216-013615  SHA256 3E3E1ED99E30965B2E2F81424CE267B3833C83F9B94D04F65EC36AC38C451508
+- Nemesis 1.0.4.14 (captive questioned on his own record, Intel rumour check always on). rdr2\stage-nemesis-10414-rumourcheck-20261216-010553
+- Wounds 0.9.9.130 (patient holds still while treated). rdr2\stage-wounds-099130-treathold-20261216-011032
+- Already live from ChatGPT: vendetta names (Heat 0.1.5).
+All unproven in game. Every fix has its own ini kill switch (see each stage's INI-SWITCHES.txt).
