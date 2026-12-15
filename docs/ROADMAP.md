@@ -3,6 +3,8 @@ Owner: ideator. Rebuilt 9 Dec 2026 by Claude from Grok's board ("RDR2 Alive: Bot
 Statuses: CONFIRMED / INSTALLED-UNTESTED / STAGED / BUILDING / KNOWN-BROKEN / ROADMAP-ONLY.
 
 
+## UPDATE 16 Dec 00:15: ChatGPT installed Outfit 0.7.547, Hostage 0.6.164, NemesisMod 1.0.4.11, Wounds 0.9.9.129, Heat 0.1.4 at 23:24-23:39 (INSTALLED-UNTESTED; Mike playing them since 23:42). Many KNOWN-BROKEN items below claim fixes there; retest before trusting. Insert crash still open.
+
 ## CURRENT STATE (15 Dec 2026 22:20 Athens; supersedes the 11 Dec block below)
 Rule from Mike 15 Dec 21:34: "dont build anything today ill let chatgpt build it." ChatGPT builds from the public repo https://github.com/mikekathetogr/rdr2-alive (start `docs/HANDOFF.md`; bugs `docs/BUGS.md`, pushed 22:18 commit abe8be6). Owner rule: `OWNERSHIP.md`. Fuller plan: `ROADMAP-20261214.md`.
 Installed 14 Dec (INSTALLED-UNTESTED unless noted): Wounds 0.9.9.125, Downed 0.1.36, Favors 0.1.18, BugMark 0.1.2, enemy retreat v1, owner rewrite.
@@ -242,3 +244,9 @@ Hostage 0.6.141, Outfit 0.7.445, Wounds 0.9.9.85, Nemesis 2.68e, BugMark 0.1.1.
 
 ## Player downed / taken hostage (Mike 11 Dec 00:05) - ROADMAP-ONLY
 Downed 0.1.29 staged (stage-Downed-ready), Mike: 'we will see'.
+
+## STAGED 16 Dec 2026 ~01:11 Athens (Claude, on top of ChatGPT's 00:25 round; waiting on Mike's "install")
+- STAGED Outfit 0.7.550 (`stage-outfit-07550-letterwriter-20261216-010801`): cash books + CashWatch (0.7.549), letter writer label (0.7.550).
+- STAGED NemesisMod 1.0.4.14 (`stage-nemesis-10414-rumourcheck-20261216-010553`): captive questioned on his own record (1.0.4.13), Intel boss rumour check every session (1.0.4.14).
+- STAGED Wounds 0.9.9.130 (`stage-wounds-099130-treathold-20261216-011032`): patient stands still while treated.
+- Follow-up: why Nemesis minted a second roster man with the same name (Clifton Logan x2).
