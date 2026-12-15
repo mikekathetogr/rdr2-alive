@@ -8,3 +8,7 @@
 - 12 Dec 2026 01:20 Mike (Q5): a 'What happened?' action - press it to get a short conversational recap of the last few minutes around him: who aggroed who, who shot first, who died/surrendered, what his crew did. Built from existing logs (CAMPGUARD, grudges, Wounds, raids). Key must not be K or F6. Build after he closes the game.
 - 13 Dec 00:04 Athens: Mike asked for a food system in game (see BUGS.md Q19; Needs mod is parked).
 - 15 Dec 15:49 Athens Mike: add to roadmap many more contested points, timed / limited-time windows. Added to ROADMAP-20261214.md section 3b (roadmap only, no build).
+- (15 Dec, Mike) Empty camp = much higher captive breakout odds and enemy raid odds; the more men left at camp, the safer.
+- (15 Dec, Mike) Interrogation without beating: talk, bribe, coerce, intimidate or assault; what works depends on the prisoner's disposition to Mike, hothead and loyalty (some can be bought, some feared, some only beaten).
+- (15 Dec, Mike) Mass grave at camp for enemy dead; display bodies as warnings (tree, post, gibbet), RimWorld-style; feeds fear, rival grit and reactions.
+- (15 Dec, Mike) Crew personalities RimWorld-style (loyal, brave, rat, troublemaker, timid) driving behaviour, plus conversations between crew at camp.
